@@ -1,0 +1,1 @@
+Static deploy: upload files at repo root to Vercel (Other / no build).
